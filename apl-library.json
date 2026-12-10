@@ -3,7 +3,7 @@
  "package": "enrich",
  "version": "1.0.0",
  "title": "مكتبة enrich للغة APL",
- "description": "مكتبة enrich للغة APL. كلمات عربية للغة APL تلف حزمة enrich.",
+ "description": "إثراء السجلات والمخرجات الطرفية بأسماء عربية: معالجات التسجيل وتحويل القيم المنطقية.",
  "entry": "enrich_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
