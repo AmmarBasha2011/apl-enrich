@@ -1,3 +1,5 @@
+Last updated: 2026-12-04
+
 # مكتبة enrich للغة APL
 
 مكتبة enrich للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `enrich`.
